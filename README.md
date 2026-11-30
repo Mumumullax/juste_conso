@@ -41,12 +41,6 @@ Le fichier `cars.csv` contient 392 voitures vendues entre 1970 et 1982. Il est t
 
 ...en cour de création...
 
-Le jeu tire 5 voitures au hasard. Pour chacune, tapez votre estimation en L/100 km (la virgule est acceptée). À la fin, le programme affiche votre erreur moyenne et celle de l'IA.
-
 ## Outils
 
 Python 3, pandas, matplotlib, scikit-learn, Jupyter dans VS Code.
-
-## Limites
-
-Les voitures du jeu de données ont plus de quarante ans : l'IA ne sait rien dire des voitures d'aujourd'hui. Elle ne regarde aussi que trois caractéristiques, alors que la consommation dépend d'autres choses (aérodynamisme, type de moteur, conduite…).
