@@ -1,12 +1,13 @@
 # La Juste Conso contre l'IA
 
 Projet IA – B1 · La Plateforme
+Groupe de 3 : Laeticia, Margaux & Reniko.
 
 ## Le projet
 
 Une voiture s'affiche avec son poids, sa puissance et sa cylindrée. Le joueur doit deviner combien elle consomme aux 100 km. Une IA fait aussi sa proposition, puis la vraie valeur est révélée : le plus proche marque le point.
 
-L'IA de ce jeu, je l'ai construite moi-même, étape par étape. Dans ce projet, une IA est une formule dont les nombres ont été trouvés à partir d'exemples. Ici, les exemples sont 392 vraies voitures, et la formule estime la consommation à partir du poids, de la puissance et de la cylindrée.
+L'IA de ce jeu, nous l'avons construite nous-même, étape par étape. Dans ce projet, une IA est une formule dont les nombres ont été trouvés à partir d'exemples. Ici, les exemples sont 392 vraies voitures, et la formule estime la consommation à partir du poids, de la puissance et de la cylindrée.
 
 ## Les données
 
